@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.player {
+  background: white;
+  width: 340px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+#cover {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+#title {
+  font-size: 22px;
+  color: #222;
+}
+
+#artist {
+  color: #777;
+  margin: 5px 0 15px;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #555;
+}
+
+#progress {
+  flex: 1;
+  cursor: pointer;
+  accent-color: #764ba2;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.controls button {
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #eee;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.controls .play {
+  width: 65px;
+  height: 65px;
+  background: #764ba2;
+  color: white;
+  font-size: 26px;
+}
+
+.volume {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.volume input {
+  flex: 1;
+  accent-color: #764ba2;
+}
+
+.playlist {
+  text-align: left;
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.playlist h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.playlist li {
+  list-style: none;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.playlist li:hover, .playlist li.active {
+  background: #764ba2;
+  color: white;
+}
+
+.autoplay {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="player">
+    <!-- Song Image -->
+    <img id="cover" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400" alt="cover">
+
+    <!-- Song Info -->
+    <h2 id="title">Song Title</h2>
+    <p id="artist">Artist Name</p>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <span id="current-time">0:00</span>
+      <input type="range" id="progress" value="0" min="0" max="100">
+      <span id="duration">0:00</span>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button onclick="prevSong()">⏮</button>
+      <button id="playBtn" class="play" onclick="togglePlay()">▶</button>
+      <button onclick="nextSong()">⏭</button>
+    </div>
+
+    <!-- Volume -->
+    <div class="volume">
+      <span>🔊</span>
+      <input type="range" id="volume" min="0" max="100" value="80">
+    </div>
+
+    <!-- Playlist -->
+    <div class="playlist">
+      <h3>Playlist</h3>
+      <ul id="songList"></ul>
+    </div>
+
+    <!-- Autoplay -->
+    <label class="autoplay">
+      <input type="checkbox" id="autoplay" checked> Autoplay Next
+    </label>
+  </div>
+
+  <!-- Audio - ye chupa hua hoga, is se hi awaz aayegi -->
+  <audio id="audio"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
